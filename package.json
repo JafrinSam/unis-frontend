@@ -1,0 +1,26 @@
+{
+  "name": "wg-tool-node",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "crypto": "^1.0.1",
+    "diff": "^8.0.2",
+    "dotenv": "^17.2.3",
+    "fs": "^0.0.1-security",
+    "gradient-string": "^3.0.0",
+    "inquirer": "^12.10.0",
+    "mongoose": "^8.19.2",
+    "ora": "^9.0.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
